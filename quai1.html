@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Métro 8 - Quai 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page-quai" data-direction="A">
+
+    <header class="entete">
+        <span class="metro">M</span>
+        <span class="ligne8">8</span>
+        <h1 id="titre">Direction Balard</h1>
+        <div class="heure" id="heure">--:--</div>
+    </header>
+
+    <main class="quai-page">
+
+        <section class="station-actuelle">
+
+            <div class="anneau"></div>
+
+            <div class="station-texte">
+                <p class="vous-etes">Vous êtes à</p>
+                <h2 id="station"></h2>
+                <p class="station-label">Station actuelle</p>
+            </div>
+
+        </section>
+
+        <section class="prochains-metros">
+
+            <h2>Prochains métros</h2>
+
+            <div id="contenu">
+
+                <div class="carte premiere">
+                    <span class="icone-train">🚇</span>
+                    <span class="libelle">1er métro</span>
+                    <span class="fleche">→</span>
+                    <span class="temps" id="temps1">—</span>
+                </div>
+
+                <div class="carte seconde">
+                    <span class="icone-train">🚇</span>
+                    <span class="libelle">2e métro</span>
+                    <span class="fleche"></span>
+                    <span class="temps" id="temps2">—</span>
+                </div>
+
+            </div>
+
+            <p class="estimation">◷ Temps d’attente estimés</p>
+
+        </section>
+
+    </main>
+
+    <div class="vague"></div>
+
+    <script src="commun.js"></script>
+    <script src="quai.js"></script>
+
+</body>
+</html>

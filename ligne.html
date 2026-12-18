@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Métro 8 - Infos trafic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="entete">
+        <span class="metro">M</span>
+        <span class="ligne8">8</span>
+        <h1>Infos trafic</h1>
+        <div class="heure" id="heure">--:--</div>
+    </header>
+
+    <main class="ligne-page">
+
+        <h2 id="direction">Direction Balard →</h2>
+
+        <div class="plan" id="plan"></div>
+
+        <section class="trafic">
+
+            <div class="icone-info">i</div>
+
+            <div class="trafic-texte">
+                <h2 id="trafic-titre">Informations trafic</h2>
+                <h3 id="trafic-message">Chargement...</h3>
+                <p id="trafic-detail"></p>
+            </div>
+
+            <div class="trafic-symbole" id="trafic-symbole"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Projet étudiant HETIC, non affilié à la RATP ni à Île-de-France Mobilités
+    </footer>
+
+    <script src="commun.js"></script>
+    <script src="ligne.js"></script>
+
+</body>
+</html>

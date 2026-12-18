@@ -1,0 +1,238 @@
+{
+    "Balard": [
+        "Boulevard Victor",
+        "Boulevard du Général Martial Valin (Ministère de la Défense)",
+        "Rue Balard (Hôpital Européen Georges Pompidou)",
+        "Avenue Félix Faure",
+        "Avenue de la Porte de Sèvres",
+        "Rue Louis Armand (Centre Aquatique Aquaboulevard)"
+    ],
+    "Lourmel": [
+        "Rue de Lourmel",
+        "Rue Vasco de Gama"
+    ],
+    "Boucicaut": [
+        "Rue Sarasate",
+        "Rue Henri Bocquillon",
+        "Rue de la Convention",
+        "Avenue Félix Faure",
+        "Rue Duranton"
+    ],
+    "Félix Faure": [
+        "Rue des Frères Morane",
+        "Place Étienne Pernet",
+        "Avenue Félix Faure"
+    ],
+    "Commerce": [
+        "Rue du Commerce",
+        "Rue des Entrepreneurs"
+    ],
+    "La Motte-Picquet - Grenelle": [
+        "Rue du Commerce",
+        "Avenue de La Motte-Picquet",
+        "Boulevard de Grenelle",
+        "Rue de Pondichéry",
+        "Avenue de Suffren"
+    ],
+    "École Militaire": [
+        "Avenue Bosquet (Tour Eiffel)",
+        "Avenue Duquesne (Hôtel des Invalides)",
+        "Avenue de La Motte-Picquet"
+    ],
+    "La Tour-Maubourg": [
+        "Boulevard de la Tour-Maubourg",
+        "Rue de Grenelle"
+    ],
+    "Invalides": [
+        "Esplanade des Invalides",
+        "Rue Robert Esnault-Pelterie",
+        "Quai d'Orsay",
+        "Pont Alexandre III"
+    ],
+    "Concorde": [
+        "Jeu de Paume (Jardin des Tuileries)",
+        "Rue de Rivoli",
+        "Rue Saint-Florentin",
+        "Musée de l'Orangerie (Jardin des Tuileries)",
+        "Rue Cambon",
+        "Rue Royale",
+        "Avenue Gabriel"
+    ],
+    "Madeleine": [
+        "Place de la Madeleine",
+        "Église",
+        "Rue Duphot (Ikea)",
+        "Rue de Sèze",
+        "Rue Tronchet"
+    ],
+    "Opéra": [
+        "Place de l'Opéra (Opéra Garnier)",
+        "Rue de la Paix",
+        "Rue Scribe",
+        "Avenue de l'Opéra"
+    ],
+    "Richelieu - Drouot": [
+        "Boulevard Haussmann",
+        "Rue de Richelieu",
+        "Boulevard Montmartre",
+        "Rue Chauchat",
+        "Rue Laffitte",
+        "Rue Taitbout",
+        "Rue Marivaux (Opéra Comique)",
+        "Boulevard des Italiens"
+    ],
+    "Grands Boulevards": [
+        "Rue du Faubourg Montmartre",
+        "Boulevard Montmartre (Musée Grévin)",
+        "Rue Montmartre",
+        "Boulevard Poissonnière",
+        "Rue Saint-Fiacre",
+        "Rue Rougemont"
+    ],
+    "Bonne Nouvelle": [
+        "Rue du Sentier",
+        "Rue du Faubourg Poissonnière",
+        "Rue d'Hauteville",
+        "Rue de Mazagran",
+        "Rue de la Lune",
+        "Boulevard de Bonne Nouvelle"
+    ],
+    "Strasbourg - Saint-Denis": [
+        "Boulevard de Sébastopol",
+        "Rue Saint-Martin",
+        "Porte Saint-Martin",
+        "Boulevard de Bonne Nouvelle",
+        "Rue Saint-Denis",
+        "Boulevard de Strasbourg",
+        "Passage du Prado"
+    ],
+    "République": [
+        "Place de la République",
+        "Rue du Temple",
+        "Avenue de la République",
+        "Rue du Faubourg du Temple",
+        "Boulevard de Magenta",
+        "Rue René Boulanger",
+        "Boulevard Saint-Martin",
+        "Boulevard Voltaire",
+        "Avenue de la République",
+        "Terrasse Émilienne Moreau-Évrard"
+    ],
+    "Filles du Calvaire": [
+        "Boulevard des Filles du Calvaire (Musée Picasso)",
+        "Rue Amelot (Cirque d'Hiver)"
+    ],
+    "Saint-Sébastien - Froissart": [
+        "Rue Froissart (Musée Pablo Picasso)",
+        "Rue Saint-Sébastien"
+    ],
+    "Chemin Vert": [
+        "Boulevard Beaumarchais / Rue Saint-Gilles (Place des Vosges)",
+        "Boulevard Beaumarchais / Rue du Chemin Vert"
+    ],
+    "Bastille": [
+        "Rue de la Roquette",
+        "Rue du Faubourg Saint-Antoine (Hôpital des Quinze-Vingts)",
+        "Opéra Bastille",
+        "Rue de Lyon (Port de l'Arsenal)",
+        "Boulevard Bourdon",
+        "Boulevard Henri IV",
+        "Place de la Bastille (Place des Vosges)",
+        "Boulevard Beaumarchais",
+        "Boulevard Richard-Lenoir"
+    ],
+    "Ledru-Rollin": [
+        "Avenue Ledru-Rollin",
+        "Rue du Faubourg Saint-Antoine",
+        "Rue Traversière",
+        "Rue de Charonne"
+    ],
+    "Faidherbe - Chaligny": [
+        "Rue Faidherbe",
+        "Rue Chaligny",
+        "Rue du Faubourg Saint-Antoine (Hôpital Saint-Antoine)"
+    ],
+    "Reuilly - Diderot": [
+        "Boulevard Diderot",
+        "Rue Claude Tillier",
+        "Rue de Reuilly",
+        "Rue de Chaligny"
+    ],
+    "Montgallet": [
+        "Rue Montgallet"
+    ],
+    "Daumesnil": [
+        "Place Félix Éboué",
+        "Rue Claude Decaen",
+        "Avenue Daumesnil",
+        "Rue de Reuilly"
+    ],
+    "Michel Bizot": [
+        "Rue de Toul",
+        "Rue de Picpus",
+        "Rue de Fécamp",
+        "Avenue Daumesnil"
+    ],
+    "Porte Dorée": [
+        "Place Édouard Renard (Palais de la Porte Dorée)",
+        "Avenue Daumesnil",
+        "Boulevard Poniatowski",
+        "Rue Ernest Lacoste",
+        "Rue de Picpus",
+        "Rue Joseph Chailley"
+    ],
+    "Porte de Charenton": [
+        "Avenue de la Porte de Charenton (Stade Léo Lagrange)",
+        "Boulevard Poniatowski",
+        "Rue Claude Decaen",
+        "Place du Cardinal Lavigerie"
+    ],
+    "Liberté": [
+        "Rue de Paris",
+        "Avenue de la Liberté",
+        "Rue de Valmy",
+        "Avenue du Général Chanzy"
+    ],
+    "Charenton - Écoles": [
+        "Rue de la République",
+        "Rue Gabrielle",
+        "Rue de Conflans",
+        "Rue de Paris",
+        "Rue des Bordeaux",
+        "Avenue Anatole France"
+    ],
+    "École Vétérinaire de Maisons-Alfort": [
+        "Carrefour de la Résistance",
+        "École Nationale Vétérinaire (Musée Fragonard)",
+        "Avenue Général Leclerc"
+    ],
+    "Maisons-Alfort - Stade": [
+        "Avenue du Général Leclerc (côté des numéros impairs)",
+        "Avenue du Général Leclerc (côté des numéros pairs)"
+    ],
+    "Maisons-Alfort - Les Juilliottes": [
+        "Rue Louis Pergaud (Centre Commercial)",
+        "Avenue du Général Leclerc",
+        "Rue du Buisson Joyeux",
+        "Avenue du Maréchal De Lattre de Tassigny"
+    ],
+    "Créteil - L'Échat": [
+        "Rue Gustave Eiffel (Hôpital Henri Mondor)",
+        "Voie Félix Éboué",
+        "Avenue du Général de Gaulle (Galerie Commerciale)",
+        "Rue Albert Einstein"
+    ],
+    "Créteil - Université": [
+        "Mail des Mèches (Université Paris 12)",
+        "Route de Choisy (Hôpital Albert Chenevier)"
+    ],
+    "Créteil - Préfecture": [
+        "Préfecture (Centre Commercial Créteil-Soleil)",
+        "Avenue du Docteur Paul Casalis (Le Mont-Mesly)"
+    ],
+    "Pointe du Lac": [
+        "Avenue François Mitterrand",
+        "Route de la Pompadour",
+        "Rue des Coteaux (Centre Madeleine Rebérioux)"
+    ]
+}

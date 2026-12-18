@@ -1,0 +1,37 @@
+{
+  "Bastille": [
+    "Rue de la Roquette",
+    "Faubourg Saint-Antoine (Hôpital des Quinze-Vingts)",
+    "Opéra Bastille",
+    "Rue de Lyon (Port de l'Arsenal)"
+  ],
+  "Maisons-Alfort - Stade": [
+    "Avenue du Général Leclerc (Côté des numéros impairs)",
+    "Avenue du Général Leclerc (Côté des numéros pairs)"
+  ],
+  "Maisons-Alfort - Les Juilliottes": [
+    "Rue Louis Pergaud (Centre Commercial)",
+    "Avenue du Général Leclerc",
+    "Rue du Buisson Joyeux",
+    "Avenue du Maréchal De Lattre de Tassigny"
+  ],
+  "Créteil - L'Échat": [
+    "Rue Gustave Eiffel (Hôpital Henri Mondor)",
+    "Voie Félix Éboué",
+    "Avenue du Général de Gaulle (Galerie Commerciale)",
+    "Rue Albert Einstein"
+  ],
+  "Créteil - Université": [
+    "Mail des Mèches (Université Paris 12)",
+    "Route de Choisy (Hôpital Albert Chenevier)"
+  ],
+  "Créteil - Préfecture": [
+    "Préfecture (Centre Commercial Créteil-Soleil)",
+    "Avenue du Docteur Paul Casalis (Le Mont-Mesly)"
+  ],
+  "Pointe du Lac": [
+    "Avenue François Mitterrand",
+    "Route de la Pompadour",
+    "Rue des Coteaux (Centre Madeleine Rebérioux)"
+  ]
+}
